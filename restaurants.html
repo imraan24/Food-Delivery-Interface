@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurants - FoodieHub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">FoodieHub</div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="restaurants.html" class="active">Restaurants</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="restaurants">
+  <h2>Popular Restaurants</h2>
+  <div class="restaurant-grid">
+
+    <div class="card" onclick="goToMenu('Spice Garden')">
+      <img src="images/restaurant1.jpg">
+      <h3>Spice Garden</h3>
+      <p>Indian Cuisine | ⭐ 4.8</p>
+    </div>
+
+    <div class="card" onclick="goToMenu('Pizza Palace')">
+      <img src="images/restaurant2.jpg">
+      <h3>Pizza Palace</h3>
+      <p>Italian Cuisine | ⭐ 4.6</p>
+    </div>
+
+    <div class="card" onclick="goToMenu('Sushi World')">
+      <img src="images/restaurant3.jpg">
+      <h3>Sushi World</h3>
+      <p>Japanese Cuisine | ⭐ 4.9</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 FoodieHub | All Rights Reserved</p>
+</footer>
+
+<script>
+function goToMenu(name) {
+  window.location.href = `menu.html?restaurant=${encodeURIComponent(name)}`;
+}
+</script>
+</body>
+</html>
